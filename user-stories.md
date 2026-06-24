@@ -1,17 +1,11 @@
-1. As a user, I want to create an account so that I can access the application.
+# User Stories
 
-2. As a user, I want to log in securely using email and password.
-
-3. As a user, I want to view a list of items on the home screen.
-
-4. As a user, I want to view detailed information about an item.
-
-5. As a user, I want to save my preferences locally.
-
-6. As a user, I want the app to fetch data from an external API.
-
-7. As a user, I want to customize settings.
-
-8. As a user, I want to receive notifications.
-
-9. As a user, I want easy navigation between screens.
+1. As a user, I want to sign up using email and password.
+2. As a user, I want login validation.
+3. As a user, I want to stay logged in using local storage.
+4. As a user, I want to see a home screen with app logo.
+5. As a user, I want to view items on home screen.
+6. As a user, I want to open a detail screen.
+7. As a user, I want navigation between home and detail screens.
+8. As a user, I want my data saved locally.
+9. As a user, I want logout functionality.
